@@ -1,4 +1,4 @@
-/<h1 align="center">Molly Maclachlan</h1>
+<h1 align="center">Molly Maclachlan</h1>
 
 I'm Molly (she/her), a Scottish nerd with a degree in software engineering who mostly uses Java and Python and has far too many hobbies and a remarkable skill for procrastination.
 
