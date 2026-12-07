@@ -1,4 +1,4 @@
-<h1 align="center">Molly Maclachlan</h1>
+/<h1 align="center">Molly Maclachlan</h1>
 
 I'm Molly (she/her), a Scottish nerd with a degree in software engineering who mostly uses Java and Python and has far too many hobbies and a remarkable skill for procrastination.
 
@@ -25,8 +25,16 @@ Some projects I've worked on in the past include:
 
 Programming projects of mine elsewhere:
 
-- **[No Dismemberment or Finishers](https://www.nexusmods.com/witcher3/mods/8154)**, a mod for *The Witcher 3: The Wild Hunt* that disables in-combat dismemberment and slow-motion finishers.
-- **[Goromorg](https://www.nexusmods.com/legendofgrimrock2/mods/170)**, **[Tunnel Ogre](https://www.nexusmods.com/legendofgrimrock2/mods/140)**, and **[Skeleton Warrior](https://www.nexusmods.com/legendofgrimrock2/mods/136)**, three mods for *The Legend of Grimrock 2* that import enemies from the previous game as assets for custom dungeon creation.
+- **[No Dismemberment or Finishers](https://www.nexusmods.com/witcher3/mods/8154)**, a mod for *The Witcher 3: The Wild Hunt* that disables in-combat dismemberment and slow-motion finishers. (This version is for the Remaster and Next-Gen branches; you can find the now unmaintained the 1.3x version [here](https://www.nexusmods.com/witcher3/mods/4232).)
+- **[Lightables](https://www.nexusmods.com/legendofgrimrock2/mods/187)**, an asset for custom dungeons for *The legend of Grimrock 2*, allowing modders to implement various light sources that can be lit by clicking on them with a specified item.
+- My enemy import mods for *The Legend of Grimrock 2*, which implement enemies from the previous game as assets for custom dungeons:
+  - **[Goromorg](https://www.nexusmods.com/legendofgrimrock2/mods/170)**
+  - **[Ice Lizard](https://www.nexusmods.com/legendofgrimrock2/mods/184)**
+  - **[Scavenger](https://www.nexusmods.com/legendofgrimrock2/mods/182)**
+  - **[Skeleton Warrior](https://www.nexusmods.com/legendofgrimrock2/mods/136)**
+  - **[Snail](https://www.nexusmods.com/legendofgrimrock2/mods/181)**
+  - **[Tunnel Ogre](https://www.nexusmods.com/legendofgrimrock2/mods/140)**
+  - **[Warden](https://www.nexusmods.com/legendofgrimrock2/mods/183)**
 
 I also have a few small Bash scripts:
 
