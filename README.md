@@ -4,7 +4,7 @@ I'm Molly (she/her), a Scottish nerd with a degree in software engineering who m
 
 <h2 align="center">Quick Links</h2>
 
-**[My website](https://murdomaclachlan.github.io/website)** probably contains most information you might be looking for.
+**[My website](https://mollymaclachlan.github.io/website)** probably contains most information you might be looking for.
 
 <h2 align="center">Experience</h2>
 
@@ -14,14 +14,14 @@ I have some lesser experience in the following languages (alphabetical order): C
 
 The projects I'm currently working on through this account are:
 
-- **[pipupdater](https://github.com/MurdoMaclachlan/pipupdater)**, a Python command-line tool to automatically update any out-of-date packages reported by [pip](https://pip.pypa.io/en/stable/).
-- **[smooth_logger](https://github.com/MurdoMaclachlan/smooth_logger)**, a simple Python logging library that lets you customise various logging scopes and whether they will be printed or saved to the log file.
-- **[smooth_progress](https://github.com/MurdoMaclachlan/smooth_progress)**, a simple Python progress bar that can be integrated with the above library.
-- **[Word Search](https://github.com/MurdoMaclachlan/WordSearch)**, a very simple Java auto-generator and auto-solver for word search puzzles, which currently needs much more development.
+- **[pipupdater](https://github.com/MollyMaclachlan/pipupdater)**, a Python command-line tool to automatically update any out-of-date packages reported by [pip](https://pip.pypa.io/en/stable/).
+- **[smooth_logger](https://github.com/MollyMaclachlan/smooth_logger)**, a simple Python logging library that lets you customise various logging scopes and whether they will be printed or saved to the log file.
+- **[smooth_progress](https://github.com/MollyMaclachlan/smooth_progress)**, a simple Python progress bar that can be integrated with the above library.
+- **[Word Search](https://github.com/MollyMaclachlan/WordSearch)**, a very simple Java auto-generator and auto-solver for word search puzzles, which currently needs much more development.
 
 Some projects I've worked on in the past include:
 
-- **[oscr](https://github.com/MurdoMaclachlan/oscr)**, **[tadr](https://github.com/MurdoMaclachlan/tadr)** and **[torcf](https://github.com/MurdoMaclachlan/torcf)**, command-line Python tools that interfaced with the Reddit API to streamline the transcribing process for members of the now shuttered [r/TranscribersOfReddit](https://old.reddit.com/r/TranscribersOfReddit/new/) project.
+- **[oscr](https://github.com/MollyMaclachlan/oscr)**, **[tadr](https://github.com/MollyMaclachlan/tadr)** and **[torcf](https://github.com/MollyMaclachlan/torcf)**, command-line Python tools that interfaced with the Reddit API to streamline the transcribing process for members of the now shuttered [r/TranscribersOfReddit](https://old.reddit.com/r/TranscribersOfReddit/new/) project.
 
 Programming projects of mine elsewhere:
 
@@ -38,11 +38,11 @@ Programming projects of mine elsewhere:
 
 I also have a few small Bash scripts:
 
-- **[installsp](https://github.com/MurdoMaclachlan/installsp)**, for streamlining the installation of Slackware packages and moving them to a local repository.
-- **[sytdl](https://github.com/MurdoMaclachlan/sytdl)**, for shortening the argument syntax of youtube-dlp, because I'm lazy.
+- **[installsp](https://github.com/MollyMaclachlan/installsp)**, for streamlining the installation of Slackware packages and moving them to a local repository.
+- **[sytdl](https://github.com/MollyMaclachlan/sytdl)**, for shortening the argument syntax of youtube-dlp, because I'm lazy.
 
 <h2 align="center">Contact</h2>
 
-Once again, my website can be found [here](https://murdomaclachlan.github.io/website).
+Once again, my website can be found [here](https://mollymaclachlan.github.io/website).
 
-You can contact me for purposes relating to my public projects at [mollymaclachlan@duck.com](mailto:mollymaclachlan@duck.com).
+You can contact me for purposes relating to my public projects at [molly@maclachlans.org.uk](mailto:molly@maclachlans.org.uk).
